@@ -1,0 +1,14 @@
+#!/bin/sh
+# Nothing leaves this computer before the privacy check has passed. Switch on once for each clone:
+#   git config core.hooksPath .githooks
+#   git config elstar.words /path/to/private/words.txt    (or "none", for the general rules only)
+words=$(git config elstar.words)
+if [ -z "$words" ]; then
+  echo "Push stopped: set elstar.words first, see .githooks/pre-push" >&2
+  exit 1
+fi
+if [ "$words" = none ]; then set --; else set -- --words "$words"; fi
+python3 "$(git rev-parse --show-toplevel)/tools/privacy-check.py" "$@" >&2 || {
+  echo "Push stopped by the privacy check." >&2
+  exit 1
+}

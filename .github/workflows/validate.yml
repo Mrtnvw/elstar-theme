@@ -14,3 +14,12 @@ jobs:
       - uses: hacs/action@main
         with:
           category: theme
+  privacy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 tools/privacy-check.py

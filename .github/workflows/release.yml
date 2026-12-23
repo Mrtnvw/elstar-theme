@@ -13,6 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Privacy check
+        run: python3 tools/privacy-check.py
       - name: Release the newest version in the changelog
         env:
           GH_TOKEN: ${{ github.token }}
