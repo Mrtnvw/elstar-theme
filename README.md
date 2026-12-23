@@ -1,0 +1,46 @@
+# Elstar theme
+
+A calm, glass-style theme for Home Assistant, in light and dark.
+
+**Looking for the whole dashboard? Start at [Elstar dashboard](https://github.com/Mrtnvw/elstar-dashboard).** That page explains everything, including this theme.
+
+![Elstar Glass on a standard dashboard](images/glass.png)
+
+You get two themes:
+
+- **Elstar Glass** has see-through cards on a colourful background, and works with any dashboard.
+- **Elstar** has solid cards. The [Elstar dashboard](https://github.com/Mrtnvw/elstar-dashboard) uses this one by itself.
+
+![The Elstar dashboard](images/dashboard.png)
+
+<!-- ha-marketplace:exclude-start -->
+## Install
+
+Open [Elstar theme in Home Assistant](https://my.home-assistant.io/redirect/hacs_repository/?owner=Mrtnvw&repository=elstar-theme&category=theme) and choose **Download**. This adds a custom repository, which asks you to connect a GitHub account once.
+<!-- ha-marketplace:exclude-end -->
+
+## Use it
+
+Click your name at the bottom left and pick the theme there.
+
+Is it not in the list? Then `configuration.yaml` misses this line. Add it and restart:
+
+```yaml
+frontend:
+  themes: !include_dir_merge_named themes
+```
+
+## Updates
+
+Updates appear under **Settings > Updates** and load by themselves. Don't edit the theme file: an update replaces it. To change something, copy the theme to a file of your own under a new name.
+
+The `th-*` variables are the meaning colours of the dashboard cards: orange for heat and attention, amber for light, blue for cold and power, green for fine, red for danger.
+
+## Notices
+
+- Elstar is an independent community project. It is not made, endorsed or supported by Apple, Home Assistant or the Open Home Foundation.
+- iPhone, iPad and Mac are trademarks of Apple Inc. Home Assistant is a trademark of its owner. The names are used only to say what this works with.
+- This project contains no Apple fonts, icons, images or code. Text uses the font already on your device. Icons are referenced by name from Material Design Icons, which Home Assistant includes.
+- The design was directed by a human and the code was written with the help of Claude, an AI model by Anthropic.
+
+MIT licence, see [LICENSE](LICENSE).
