@@ -16,7 +16,9 @@ You get two themes:
 <!-- ha-marketplace:exclude-start -->
 ## Install
 
-Open [Elstar theme in Home Assistant](https://my.home-assistant.io/redirect/hacs_repository/?owner=Mrtnvw&repository=elstar-theme&category=theme) and choose **Add**, because it is a custom repository, and then **Install**. If it asks you to connect a GitHub account, do that once and open the link again.
+Open the Marketplace in Home Assistant (called HACS in older versions), search for **Elstar** and pick **Elstar Theme**. Choose **Install**.
+
+Can't find it? Your Marketplace may still have an older list. Then use [this link](https://my.home-assistant.io/redirect/hacs_repository/?owner=Mrtnvw&repository=elstar-theme&category=theme): Home Assistant asks whether to add the theme as a custom repository. Choose **Add**, and then **Install**. If it asks you to connect a GitHub account, do that once and open the link again.
 <!-- ha-marketplace:exclude-end -->
 
 ## Use it
