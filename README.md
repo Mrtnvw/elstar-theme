@@ -1,5 +1,9 @@
 # Elstar theme
 
+<!-- ha-marketplace:exclude-start -->
+[![Open the Elstar theme in the Marketplace of your Home Assistant](https://img.shields.io/badge/Marketplace-available-41BDF5)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Mrtnvw&repository=elstar-theme&category=theme) [![Latest version](https://img.shields.io/github/v/release/Mrtnvw/elstar-theme)](https://github.com/Mrtnvw/elstar-theme/releases/latest)
+<!-- ha-marketplace:exclude-end -->
+
 A calm, glass-style theme for Home Assistant, in light and dark.
 
 **Looking for the whole dashboard? Start at [Elstar dashboard](https://github.com/Mrtnvw/elstar-dashboard).** That page explains everything, including this theme.
