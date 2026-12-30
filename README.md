@@ -8,14 +8,14 @@ A calm, glass-style theme for Home Assistant, in light and dark.
 
 **Looking for the whole dashboard? Start at [Elstar dashboard](https://github.com/Mrtnvw/elstar-dashboard).** That page explains everything, including this theme.
 
+[![A desk with the Elstar dashboard on a monitor and on a phone, half in the evening and half by day](images/elstar.webp)](https://github.com/Mrtnvw/elstar-dashboard)
+
 ![Elstar Glass in light and dark on a standard dashboard](images/glass.webp)
 
 You get two themes:
 
 - **Elstar Glass** has see-through cards on a colourful background, and works with any dashboard.
 - **Elstar** has solid cards. The [Elstar dashboard](https://github.com/Mrtnvw/elstar-dashboard) uses this one by itself.
-
-![The Elstar dashboard](images/dashboard.webp)
 
 <!-- ha-marketplace:exclude-start -->
 ## Install
